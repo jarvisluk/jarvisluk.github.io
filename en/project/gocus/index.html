@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="robots" content="index, follow, noimageindex, max-image-preview:none" />
+    <meta name="description" content="A Git panel that floats beside the editor, made for AI coding tools such as Codex and Claude Code." />
+    <title>Gocus — Jarvis Luk — Design portfolio</title>
+    <script>
+      // First visit to a Chinese (unprefixed) page: send non-Chinese browsers to /en before paint.
+      // A choice made with the language toggle (localStorage "lang") wins; explicit /en URLs and crawlers are left alone.
+      (function(){
+        var p=location.pathname;
+        if(p==='/en'||p.indexOf('/en/')===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+        var stored;try{stored=localStorage.getItem('lang');}catch(e){}
+        var lang=stored;
+        if(!lang){
+          var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+          lang='en';
+          for(var i=0;i<list.length;i++){var l=String(list[i]).toLowerCase();if(l.indexOf('zh')===0){lang='zh';break;}if(l.indexOf('en')===0)break;}
+        }
+        if(lang==='en')location.replace('/en'+p+location.search+location.hash);
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      /* Load intro curtain (timeline in src/intro.js). Only active once the inline script below adds html.intro: no JS / reduced motion = no intro. */
+      #intro{display:none}
+      html.intro #intro{display:block;position:fixed;inset:0;z-index:300;pointer-events:none}
+      #intro>div{position:absolute;inset:0;will-change:transform}
+      .intro-band{background:#2c5a46}
+      .intro-cover{background:#d7ef69;display:grid;place-items:center}
+      .intro-sq{width:14px;height:14px;background:#182f28;animation:intro-flip 1s cubic-bezier(.7,0,.2,1) infinite}
+      .intro-bar{position:absolute;left:4.15vw;right:4.15vw;bottom:48px;height:1px;background:rgba(24,47,40,.18);overflow:hidden}
+      .intro-bar i{position:absolute;inset:0;background:#182f28;transform-origin:0 50%;transform:scaleX(0);animation:intro-load 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+      @keyframes intro-flip{0%{transform:scale(0) rotate(-90deg)}35%,100%{transform:none}}
+      @keyframes intro-load{to{transform:scaleX(.85)}}
+      @media(max-width:700px){.intro-bar{left:24px;right:24px;bottom:32px}}
+    </style>
+    <script type="module" crossorigin src="/assets/index-prWrSOTT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DTK3nFjF.css">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Gocus — Jarvis Luk — Design portfolio" />
+    <meta property="og:description" content="A Git panel that floats beside the editor, made for AI coding tools such as Codex and Claude Code." />
+    <link rel="canonical" href="https://jarvisluk.github.io/en/project/gocus/" />
+    <meta property="og:url" content="https://jarvisluk.github.io/en/project/gocus/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://jarvisluk.github.io/project/gocus/" />
+    <link rel="alternate" hreflang="en" href="https://jarvisluk.github.io/en/project/gocus/" />
+    <link rel="alternate" hreflang="x-default" href="https://jarvisluk.github.io/project/gocus/" />
+  </head>
+  <body><div id="intro" aria-hidden="true"><div class="intro-band"></div><div class="intro-cover"><i class="intro-sq"></i><span class="intro-bar"><i></i></span></div></div><script>
+      // Hide the page before first paint; src/intro.js plays the timeline. If that script never starts, show the page anyway.
+      (function(){
+        if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+        var d=document.documentElement,p=location.pathname.replace(/\/+$/,'');d.classList.add('intro');
+        // Home: a page load always opens on the timeline (no jump to #work / #lab, no restored scroll), and after the
+        // curtain lifts the timeline plays. In-app links to #work still scroll there. Other pages just fade in.
+        if(p===''||p==='/en'){
+          if('scrollRestoration' in history)history.scrollRestoration='manual';
+          if(location.hash==='#work'||location.hash==='#lab')history.replaceState(history.state,'',location.pathname+location.search);
+          if(!location.hash)d.classList.add('intro-hero');
+        }
+        window.__introT0=Date.now();
+        setTimeout(function(){if(!window.__introStarted){d.classList.remove('intro','intro-hero');var s=document.getElementById('intro');s&&s.remove();}},5000);
+      })();
+    </script><div id="root" data-route="/en/project/gocus/"><a href="#main" class="skip-link">Skip to content</a><header class="header wrap"><a class="wordmark" href="/en/" aria-label="Jarvis Luk — home">Jarvis Luk<span class="brand-square"></span></a><nav aria-label="Main navigation"><a class="nav-work active" href="/en/#work">Work</a><a href="/en/#lab">Lab</a><button class="language" aria-label="切换至中文">中<span class="language-other"> / <!-- -->EN</span></button></nav></header><main id="main" class="detail reflowed-case has-surface theme-dark" style="--case-accent:#f2b431"><section class="detail-intro wrap"><a class="back-link" href="/en/#work"><svg class="arrow " style="transform:rotate(180deg)" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>All projects</a><div class="detail-heading"><h1>Gocus</h1><span>Desktop tool · AI-native coding</span></div><div class="detail-split"><div><div class="detail-lead is-stacked"><h2>Git history, beside your flow.</h2><div><p>A Git panel beside AI-native editors that keeps agent commits, branches and worktrees in view.</p><p class="detail-credit">Individual project</p><div class="detail-actions"><a class="is-primary" href="https://github.com/jarvisluk/gocus/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5"></path></svg>Download for macOS</a><a class="" href="https://github.com/jarvisluk/gocus/releases" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>View GitHub Releases</a></div></div></div><div class="brief-grid"><div><h3><span>0<!-- -->1</span>The question</h3><p>Agents commit and open worktrees faster than people do. How do you follow the repository without leaving the conversation?</p></div><div><h3><span>0<!-- -->2</span>The approach</h3><p>Fold the state you check most into one narrow panel, and confirm every Git change first.</p></div><div><h3><span>0<!-- -->3</span>The output</h3><p>macOS and Windows app, an official site and a Codex plugin preview.</p></div></div></div><div class="case-hero hero-embed"><figure class="case-embed is-app"><div class="case-embed-frame" style="width:342px;height:760px"><iframe src="/embeds/gocus/panel/index.html?lang=en" title="Interactive Gocus panel" loading="lazy"></iframe></div></figure></div></div></section><div class="case-rail"><div class="wrap"><span class="case-rail-title">Gocus</span><nav aria-label="Project chapters"><button aria-current="location"><span>01</span>Context</button><button><span>02</span>Graph</button><button><span>03</span>Components</button><button><span>04</span>Guidelines</button><button><span>05</span>Icon</button></nav></div></div><section id="chapter-context" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">01</span><h2>Faster agents need a clearer view.</h2></div><p>Coding with AI, the main surface is a conversation, not an IDE. Agents commit and open worktrees constantly; an IDE’s Git sidebar can’t keep up, and a full Git client breaks the flow. Gocus holds only what you check most: branches, commits, worktrees and current changes.</p></div><ul class="case-principles"><li><span>0<!-- -->1</span>Every Git change is confirmed first.</li><li><span>0<!-- -->2</span>Merged worktrees are marked safe to clean.</li><li><span>0<!-- -->3</span>One click back to the editor, Finder or Terminal.</li></ul></div></section><section id="chapter-graph" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">02</span><h2>Every fork, easy to read.</h2></div><p>The commit graph is what people look at most. Curve, node spacing and half-pixel alignment were all tuned against real repositories. The graph below uses the app’s own formulas; try dragging it.</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/code/index.html?part=graph&amp;lang=en" title="Gocus commit graph drawing" loading="lazy" style="height:900px"></iframe></div></figure></div></section><section id="chapter-library" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">03</span><h2>A compact component set.</h2></div><p>Every part of the panel comes from one set of ui-* primitives. The components below are lifted from 0.1.12 with its original CSS, states side by side; some respond to clicks.</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/panel/library.html?lang=en" title="Gocus component library" loading="lazy" style="height:1400px"></iframe></div></figure></div></section><section id="chapter-guidelines" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">04</span><h2>Guidelines enforced in code.</h2></div><p>Type, colour, spacing and control sizes live in CSS tokens, read live below. The rules come from DESIGN.md and a Stylelint rule checks them on every change.</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/panel/guidelines.html?lang=en" title="Gocus design guidelines" loading="lazy" style="height:1000px"></iframe></div></figure></div></section><section id="chapter-identity" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">05</span><h2>The icon: one main line, one branch.</h2></div><p>The icon comes from the commit graph: a graphite tile, a fading dot grid, three commits on an amber line and one blue branch. Below, the original SVG is split into five layers: explode them, show construction lines, or hover one to isolate it.</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/icon/index.html?lang=en" title="Gocus icon breakdown" loading="lazy" style="height:1500px"></iframe></div></figure></div></section><section class="next-project"><a class="wrap" href="/en/project/web-style/"><span>Next project</span><div><h2>Web Style Visualisation</h2><svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><p>Style names, turned into parameters.</p></a></section><div class="detail-bottom wrap"><a href="/en/#work">All projects<svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><span>Jarvis Luk</span></div></main></div></body>
+</html>

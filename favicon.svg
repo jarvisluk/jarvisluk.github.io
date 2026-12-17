@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <defs>
-    <linearGradient id="jl-glaze" x1="15%" y1="12%" x2="85%" y2="88%">
-      <stop offset="0%" stop-color="#83b4a2" />
-      <stop offset="55%" stop-color="#7aaa98" />
-      <stop offset="100%" stop-color="#6d9e8b" />
-    </linearGradient>
-  </defs>
-  <rect x="10" y="10" width="80" height="80" rx="24" fill="url(#jl-glaze)" />
-  <path d="M39 30v24c0 8.5-5.5 14-14 14h-3v-8h2.5c3.8 0 6-2.2 6-6.2V30H39zm14 0h8.5v30H77v8H53V30z" fill="#171717" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#182f28"/><text x="12" y="45" fill="#f7f7f2" font-family="Arial" font-size="36" font-weight="bold">JL</text><rect x="48" y="12" width="7" height="7" fill="#d7ef69"/></svg>

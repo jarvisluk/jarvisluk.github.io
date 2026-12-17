@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="robots" content="index, follow, noimageindex, max-image-preview:none" />
+    <meta name="description" content="为韶音 OpenSwim Pro 2 游泳耳机设计的配套 App，连接本地音乐管理、游泳训练和运动数据。" />
+    <title>OpenSwim Pro 2 UX Design — 陆俊荣 — 设计作品集</title>
+    <script>
+      // First visit to a Chinese (unprefixed) page: send non-Chinese browsers to /en before paint.
+      // A choice made with the language toggle (localStorage "lang") wins; explicit /en URLs and crawlers are left alone.
+      (function(){
+        var p=location.pathname;
+        if(p==='/en'||p.indexOf('/en/')===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+        var stored;try{stored=localStorage.getItem('lang');}catch(e){}
+        var lang=stored;
+        if(!lang){
+          var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+          lang='en';
+          for(var i=0;i<list.length;i++){var l=String(list[i]).toLowerCase();if(l.indexOf('zh')===0){lang='zh';break;}if(l.indexOf('en')===0)break;}
+        }
+        if(lang==='en')location.replace('/en'+p+location.search+location.hash);
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      /* Load intro curtain (timeline in src/intro.js). Only active once the inline script below adds html.intro: no JS / reduced motion = no intro. */
+      #intro{display:none}
+      html.intro #intro{display:block;position:fixed;inset:0;z-index:300;pointer-events:none}
+      #intro>div{position:absolute;inset:0;will-change:transform}
+      .intro-band{background:#2c5a46}
+      .intro-cover{background:#d7ef69;display:grid;place-items:center}
+      .intro-sq{width:14px;height:14px;background:#182f28;animation:intro-flip 1s cubic-bezier(.7,0,.2,1) infinite}
+      .intro-bar{position:absolute;left:4.15vw;right:4.15vw;bottom:48px;height:1px;background:rgba(24,47,40,.18);overflow:hidden}
+      .intro-bar i{position:absolute;inset:0;background:#182f28;transform-origin:0 50%;transform:scaleX(0);animation:intro-load 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+      @keyframes intro-flip{0%{transform:scale(0) rotate(-90deg)}35%,100%{transform:none}}
+      @keyframes intro-load{to{transform:scaleX(.85)}}
+      @media(max-width:700px){.intro-bar{left:24px;right:24px;bottom:32px}}
+    </style>
+    <script type="module" crossorigin src="/assets/index-prWrSOTT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DTK3nFjF.css">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="OpenSwim Pro 2 UX Design — 陆俊荣 — 设计作品集" />
+    <meta property="og:description" content="为韶音 OpenSwim Pro 2 游泳耳机设计的配套 App，连接本地音乐管理、游泳训练和运动数据。" />
+    <link rel="canonical" href="https://jarvisluk.github.io/project/shokz/" />
+    <meta property="og:url" content="https://jarvisluk.github.io/project/shokz/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://jarvisluk.github.io/project/shokz/" />
+    <link rel="alternate" hreflang="en" href="https://jarvisluk.github.io/en/project/shokz/" />
+    <link rel="alternate" hreflang="x-default" href="https://jarvisluk.github.io/project/shokz/" />
+    <link rel="preload" as="image" href="/assets/elements/sk-home.webp?v=04100449" fetchPriority="high"/>
+  </head>
+  <body><div id="intro" aria-hidden="true"><div class="intro-band"></div><div class="intro-cover"><i class="intro-sq"></i><span class="intro-bar"><i></i></span></div></div><script>
+      // Hide the page before first paint; src/intro.js plays the timeline. If that script never starts, show the page anyway.
+      (function(){
+        if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+        var d=document.documentElement,p=location.pathname.replace(/\/+$/,'');d.classList.add('intro');
+        // Home: a page load always opens on the timeline (no jump to #work / #lab, no restored scroll), and after the
+        // curtain lifts the timeline plays. In-app links to #work still scroll there. Other pages just fade in.
+        if(p===''||p==='/en'){
+          if('scrollRestoration' in history)history.scrollRestoration='manual';
+          if(location.hash==='#work'||location.hash==='#lab')history.replaceState(history.state,'',location.pathname+location.search);
+          if(!location.hash)d.classList.add('intro-hero');
+        }
+        window.__introT0=Date.now();
+        setTimeout(function(){if(!window.__introStarted){d.classList.remove('intro','intro-hero');var s=document.getElementById('intro');s&&s.remove();}},5000);
+      })();
+    </script><div id="root" data-route="/project/shokz/"><a href="#main" class="skip-link">跳至内容</a><header class="header wrap"><a class="wordmark" href="/" aria-label="陆俊荣 — 首页">陆俊荣<span class="brand-square"></span></a><nav aria-label="主导航"><a class="nav-work active" href="/#work">项目</a><a href="/#lab">小尝试</a><button class="language" aria-label="Switch to English">EN<span class="language-other"> / <!-- -->中</span></button></nav></header><main id="main" class="detail reflowed-case has-surface" style="--case-accent:#e9f0f5"><section class="detail-intro wrap"><a class="back-link" href="/#work"><svg class="arrow " style="transform:rotate(180deg)" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>返回全部项目</a><div class="detail-heading"><h1>OpenSwim Pro 2 UX Design</h1><span>App 体验设计 · 运动耳机</span></div><div class="detail-lead"><h2>让耳机里的音乐陪你游完每一程</h2><div><p>OpenSwim Pro 2 是能在水下用的骨传导耳机，可以脱离手机播放音乐。配套 App 负责在下水前把音乐、训练和网络准备好。</p><p class="detail-credit">韶音 Shokz · App 界面设计</p></div></div><figure class="case-hero hero-board"><img src="/assets/elements/sk-home.webp?v=04100449" alt="首页：蓝牙模式与本地模式" fetchPriority="high"/></figure><div class="brief-grid"><div><h3><span>0<!-- -->1</span>设计问题</h3><p>耳机能脱离手机播放音乐、记录游泳数据，App 怎样让导入音乐、设置训练和回看数据都足够简单？</p></div><div><h3><span>0<!-- -->2</span>设计路径</h3><p>把需要手机的事都放在下水前完成，水里只靠耳机；最容易失败的配网流程按条件前置、选择代替输入、按原因处理错误重新设计。</p></div><div><h3><span>0<!-- -->3</span>项目产出</h3><p>配套 App 界面设计，以及音频导入配网流程的交互优化。</p></div></div></section><div class="case-rail"><div class="wrap"><span class="case-rail-title">OpenSwim Pro 2 UX Design</span><nav aria-label="项目章节"><button aria-current="location"><span>01</span>首页</button><button><span>02</span>训练</button><button><span>03</span>播放</button><button><span>04</span>数据</button><button><span>05</span>导入</button><button><span>06</span>配网</button><button><span>07</span>课程</button><button><span>08</span>曲库</button></nav></div></div><section id="chapter-homepage" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">01</span><h2>先分清耳机在用哪种方式工作</h2></div><p>耳机有两种用法：连手机听，和在泳池里脱离手机听。首页先讲清模式，再把两种场景最常用的入口放在第一屏。</p></div></div></section><section id="chapter-training" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">02</span><h2>训练在岸上设好，水里只用按键</h2></div><p>游泳时手机不在身边，屏幕也没法操作。所以训练的选择和参数都放在下水前完成，水里长按耳机的模式键就能结束训练，不必再碰手机。</p></div><div class="media-group layout-board single-item"><figure class="case-media media-diagram"><button class="asset-button" aria-label="放大：自由训练与课程训练"><img src="/assets/elements/sk-training.webp?v=7da8342c" alt="自由训练与课程训练" width="3200" height="2133" loading="lazy" decoding="async"/><span class="asset-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" stroke="currentColor" stroke-width="1.5"></path></svg></span></button><figcaption>自由训练与课程训练</figcaption></figure></div></div></section><section id="chapter-player" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">03</span><h2>按场景选音效而不是调频段</h2></div><p>没人会在泳池边研究均衡器。音效按场景命名：日常听歌、听课、戴耳塞游泳，选一个就好。</p></div><div class="media-group layout-board single-item"><figure class="case-media media-diagram"><button class="asset-button" aria-label="放大：播放页与音效模式"><img src="/assets/elements/sk-player.webp?v=b4d863f2" alt="播放页与音效模式" width="3200" height="2133" loading="lazy" decoding="async"/><span class="asset-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" stroke="currentColor" stroke-width="1.5"></path></svg></span></button><figcaption>播放页与音效模式</figcaption></figure></div></div></section><section id="chapter-data" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">04</span><h2>进步要靠对比才看得出</h2></div><p>单次数字意义有限，数据分三层：最近一次和个人最佳、单次分组详情、按日周月年的长期对比。</p></div><div class="media-group layout-board single-item"><figure class="case-media media-diagram"><button class="asset-button" aria-label="放大：运动数据的三个层级"><img src="/assets/elements/sk-data.webp?v=daf931b4" alt="运动数据的三个层级" width="3200" height="2133" loading="lazy" decoding="async"/><span class="asset-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" stroke="currentColor" stroke-width="1.5"></path></svg></span></button><figcaption>运动数据的三个层级</figcaption></figure></div></div></section><section id="chapter-import" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">05</span><h2>本地模式的前提：先把歌放进耳机</h2></div><p>脱离手机播放，歌得提前存进耳机。QQ 音乐、手机文件和电脑三种来源并列给出；其中 QQ 音乐要求耳机自己联网，最容易出错，也是下一节优化的对象。</p></div><div class="media-group layout-board single-item"><figure class="case-media media-diagram"><button class="asset-button" aria-label="放大：三种导入方式"><img src="/assets/elements/sk-import.webp?v=77c4506f" alt="三种导入方式" width="3200" height="2133" loading="lazy" decoding="async"/><span class="asset-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" stroke="currentColor" stroke-width="1.5"></path></svg></span></button><figcaption>三种导入方式</figcaption></figure></div></div></section><section id="chapter-wifi" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">06</span><h2>优化：让耳机顺利连上网</h2></div><p>照搬了常见的物联网做法问题在于，多种条件，要等连接失败后才会暴露。如何把判断前置，减少等待时间，并且结合硬件特征优化APP端的配网流程？</p></div><ul class="case-principles"><li><span>0<!-- -->1</span>条件前置：开始前就讲清网络和电量要求，不满足的直接拦下</li><li><span>0<!-- -->2</span>选择代替输入：只列耳机连得上的网络，已保存的自动填密码；热点并入同一页</li><li><span>0<!-- -->3</span>按原因归类错误：同类原因用同一条提示，并说明该做什么</li></ul><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/shokz/wifi/index.html?lang=zh" title="配网流程优化前后对比" loading="lazy" style="height:800px"></iframe></div></figure></div></section><section id="chapter-courses" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">07</span><h2>官方课程降低门槛，自定义留给老手</h2></div><p>可以跟官方课程，也可以自己编排训练，最后都发送到耳机，游的时候不用看手机。</p></div><div class="media-group layout-board single-item"><figure class="case-media media-diagram"><button class="asset-button" aria-label="放大：课程库与课程编辑"><img src="/assets/elements/sk-courses.webp?v=4da2e195" alt="课程库与课程编辑" width="3200" height="2133" loading="lazy" decoding="async"/><span class="asset-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" stroke="currentColor" stroke-width="1.5"></path></svg></span></button><figcaption>课程库与课程编辑</figcaption></figure></div></div></section><section id="chapter-tracks" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">08</span><h2>兼顾曲目来源与收听顺序</h2></div><p>文件夹看来源，歌单管顺序；存储空间和过期曲目直接标出，免得到泳池边才发现放不了。</p></div><div class="media-group layout-board single-item"><figure class="case-media media-diagram"><button class="asset-button" aria-label="放大：全部、文件夹与歌单"><img src="/assets/elements/sk-library.webp?v=585c6dfb" alt="全部、文件夹与歌单" width="3200" height="2133" loading="lazy" decoding="async"/><span class="asset-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" stroke="currentColor" stroke-width="1.5"></path></svg></span></button><figcaption>全部、文件夹与歌单</figcaption></figure></div></div></section><section class="next-project"><a class="wrap" href="/project/pebble-bot/"><span>下一个项目</span><div><h2>Pebble Bot</h2><svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><p>把多台设备上的编码 Agent 织成一张私有网</p></a></section><div class="detail-bottom wrap"><a href="/#work">返回全部项目<svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><span>陆俊荣</span></div></main></div></body>
+</html>

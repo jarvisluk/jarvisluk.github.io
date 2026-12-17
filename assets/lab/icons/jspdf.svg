@@ -1,0 +1,6 @@
+<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>jsPDF Blend Modes</title>
+<defs><clipPath id="a"><circle cx="9" cy="9" r="6.5"/></clipPath></defs>
+<circle cx="9" cy="9" r="6.5" fill="#E20074"/>
+<circle cx="15" cy="15" r="6.5" fill="#00A6D6"/>
+<circle cx="15" cy="15" r="6.5" fill="#000061" clip-path="url(#a)"/>
+</svg>

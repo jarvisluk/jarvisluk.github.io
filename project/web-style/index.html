@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="robots" content="index, follow, noimageindex, max-image-preview:none" />
+    <meta name="description" content="一个给人和 Agent 共用的设计工具：选一种风格，整张示例页实时换肤，调好的参数导出成 CSS 变量；Agent 通过 WebMCP 直接操作同一个工作台。" />
+    <title>Web Style Visualisation — 陆俊荣 — 设计作品集</title>
+    <script>
+      // First visit to a Chinese (unprefixed) page: send non-Chinese browsers to /en before paint.
+      // A choice made with the language toggle (localStorage "lang") wins; explicit /en URLs and crawlers are left alone.
+      (function(){
+        var p=location.pathname;
+        if(p==='/en'||p.indexOf('/en/')===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+        var stored;try{stored=localStorage.getItem('lang');}catch(e){}
+        var lang=stored;
+        if(!lang){
+          var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+          lang='en';
+          for(var i=0;i<list.length;i++){var l=String(list[i]).toLowerCase();if(l.indexOf('zh')===0){lang='zh';break;}if(l.indexOf('en')===0)break;}
+        }
+        if(lang==='en')location.replace('/en'+p+location.search+location.hash);
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      /* Load intro curtain (timeline in src/intro.js). Only active once the inline script below adds html.intro: no JS / reduced motion = no intro. */
+      #intro{display:none}
+      html.intro #intro{display:block;position:fixed;inset:0;z-index:300;pointer-events:none}
+      #intro>div{position:absolute;inset:0;will-change:transform}
+      .intro-band{background:#2c5a46}
+      .intro-cover{background:#d7ef69;display:grid;place-items:center}
+      .intro-sq{width:14px;height:14px;background:#182f28;animation:intro-flip 1s cubic-bezier(.7,0,.2,1) infinite}
+      .intro-bar{position:absolute;left:4.15vw;right:4.15vw;bottom:48px;height:1px;background:rgba(24,47,40,.18);overflow:hidden}
+      .intro-bar i{position:absolute;inset:0;background:#182f28;transform-origin:0 50%;transform:scaleX(0);animation:intro-load 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+      @keyframes intro-flip{0%{transform:scale(0) rotate(-90deg)}35%,100%{transform:none}}
+      @keyframes intro-load{to{transform:scaleX(.85)}}
+      @media(max-width:700px){.intro-bar{left:24px;right:24px;bottom:32px}}
+    </style>
+    <script type="module" crossorigin src="/assets/index-prWrSOTT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DTK3nFjF.css">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="Web Style Visualisation — 陆俊荣 — 设计作品集" />
+    <meta property="og:description" content="一个给人和 Agent 共用的设计工具：选一种风格，整张示例页实时换肤，调好的参数导出成 CSS 变量；Agent 通过 WebMCP 直接操作同一个工作台。" />
+    <link rel="canonical" href="https://jarvisluk.github.io/project/web-style/" />
+    <meta property="og:url" content="https://jarvisluk.github.io/project/web-style/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://jarvisluk.github.io/project/web-style/" />
+    <link rel="alternate" hreflang="en" href="https://jarvisluk.github.io/en/project/web-style/" />
+    <link rel="alternate" hreflang="x-default" href="https://jarvisluk.github.io/project/web-style/" />
+    <link rel="preload" as="image" href="/assets/elements/ws-hero.webp?v=bc69652b" fetchPriority="high"/>
+  </head>
+  <body><div id="intro" aria-hidden="true"><div class="intro-band"></div><div class="intro-cover"><i class="intro-sq"></i><span class="intro-bar"><i></i></span></div></div><script>
+      // Hide the page before first paint; src/intro.js plays the timeline. If that script never starts, show the page anyway.
+      (function(){
+        if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+        var d=document.documentElement,p=location.pathname.replace(/\/+$/,'');d.classList.add('intro');
+        // Home: a page load always opens on the timeline (no jump to #work / #lab, no restored scroll), and after the
+        // curtain lifts the timeline plays. In-app links to #work still scroll there. Other pages just fade in.
+        if(p===''||p==='/en'){
+          if('scrollRestoration' in history)history.scrollRestoration='manual';
+          if(location.hash==='#work'||location.hash==='#lab')history.replaceState(history.state,'',location.pathname+location.search);
+          if(!location.hash)d.classList.add('intro-hero');
+        }
+        window.__introT0=Date.now();
+        setTimeout(function(){if(!window.__introStarted){d.classList.remove('intro','intro-hero');var s=document.getElementById('intro');s&&s.remove();}},5000);
+      })();
+    </script><div id="root" data-route="/project/web-style/"><a href="#main" class="skip-link">跳至内容</a><header class="header wrap"><a class="wordmark" href="/" aria-label="陆俊荣 — 首页">陆俊荣<span class="brand-square"></span></a><nav aria-label="主导航"><a class="nav-work active" href="/#work">项目</a><a href="/#lab">小尝试</a><button class="language" aria-label="Switch to English">EN<span class="language-other"> / <!-- -->中</span></button></nav></header><main id="main" class="detail reflowed-case has-surface" style="--case-accent:#e8edf5"><section class="detail-intro wrap"><a class="back-link" href="/#work"><svg class="arrow " style="transform:rotate(180deg)" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>返回全部项目</a><div class="detail-heading"><h1>Web Style Visualisation</h1><span>Agent 设计工具 · WebMCP</span></div><div class="detail-lead"><h2>把风格名词拆成参数</h2><div><p>一个 Agent 设计工具：选一种风格，整张示例页实时换肤，参数导出成 CSS 变量；Agent 通过 WebMCP 调用同一套工具。</p><p class="detail-credit">个人项目</p><div class="detail-actions" style="--action:#0a84ff;--action-ink:#ffffff"><a class="is-primary" href="https://jarvisluk.github.io/Web_Style_Visualization/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>在线试用</a><a class="" href="https://github.com/jarvisluk/Web_Style_Visualization" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>查看 GitHub</a></div></div></div><figure class="case-hero hero-board"><img src="/assets/elements/ws-hero.webp?v=bc69652b" alt="设计风格工作台：左边选风格，中间整页预览，右边调参" fetchPriority="high"/></figure><div class="brief-grid"><div><h3><span>0<!-- -->1</span>设计问题</h3><p>“玻璃拟态”“粗野主义”这样的风格名词，怎样才能在一整页上看清，并落到具体的参数？</p></div><div><h3><span>0<!-- -->2</span>设计路径</h3><p>同一张示例页在 10 种风格间切换，每种风格拆成一组校验过的 CSS 变量；工作台与预览分开配色，生成交给外部 Agent。</p></div><div><h3><span>0<!-- -->3</span>项目产出</h3><p>在线工作台、WebMCP 工具、JS API 与 Agent Skill。</p></div></div></section><div class="case-rail"><div class="wrap"><span class="case-rail-title">Web Style Visualisation</span><nav aria-label="项目章节"><button aria-current="location"><span>01</span>情境</button><button><span>02</span>示例页</button><button><span>03</span>工作台</button><button><span>04</span>组件库</button><button><span>05</span>Agent</button></nav></div></div><section id="chapter-context" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">01</span><h2>风格名词要放到整页里才看得懂</h2></div><p>“玻璃拟态”“粗野主义”这样的词，说明不了一种风格放到整个产品上是什么样子。所以这里让同一张页面在风格之间切换，再把每种风格拆回一组 CSS 变量。</p></div><ul class="case-principles"><li><span>0<!-- -->1</span>10 种预设：从液态玻璃、杂志编辑到像素复古</li><li><span>0<!-- -->2</span>一份 29 个变量的清单，覆盖颜色、形状、阴影、字体和特效</li><li><span>0<!-- -->3</span>导出 CSS 变量，或复制一条能还原当前样子的链接</li></ul><figure class="case-embed is-sheet is-site"><div class="case-embed-frame"><iframe src="https://jarvisluk.github.io/Web_Style_Visualization/?style=liquid-glass&amp;lang=zh" title="可直接操作：左侧换风格，右侧调参" loading="lazy" style="height:860px"></iframe></div><figcaption>可直接操作：左侧换风格，右侧调参<a href="https://jarvisluk.github.io/Web_Style_Visualization/?style=liquid-glass" target="_blank" rel="noopener noreferrer">新窗口打开<!-- --> ↗</a></figcaption></figure></div></section><section id="chapter-canvas" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">02</span><h2>用一整页来判断风格</h2></div><p>风格要放进完整的页面层级才看得出气质。示例页 Lumen 包含数据面板、表单和组件，用容器查询排版，桌面、平板、手机三种宽度直接在画布里切换。</p></div><figure class="case-embed is-sheet is-site"><div class="case-embed-frame"><iframe src="https://jarvisluk.github.io/Web_Style_Visualization/?style=editorial&amp;lang=zh" title="杂志编辑风格：暖色纸张、墨色排版与细线" loading="lazy" style="height:860px"></iframe></div><figcaption>杂志编辑风格：暖色纸张、墨色排版与细线<a href="https://jarvisluk.github.io/Web_Style_Visualization/?style=editorial" target="_blank" rel="noopener noreferrer">新窗口打开<!-- --> ↗</a></figcaption></figure></div></section><section id="chapter-studio" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">03</span><h2>工作台不跟着预览变色</h2></div><p>第一版整个界面都跟着风格变，切到粗野主义时连控件都难以辨认。重新设计后，工作台用自己的中性色，只有画布跟随预览风格；调参面板先放该风格独有的参数。</p></div><ul class="case-principles"><li><span>0<!-- -->1</span>工作台与预览各用一套 token，换风格不影响可读性</li><li><span>0<!-- -->2</span>每种风格的专属参数排在最前</li><li><span>0<!-- -->3</span>拖动滑块时只更新变量，不重建面板</li></ul></div></section><section id="chapter-library" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">04</span><h2>一套只服务工作台的组件</h2></div><p>工作台的组件建立在一组中性 token 上：锌灰底加一种紫色强调色，刻意不和任何预设撞色。</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/webstyle/library.html?lang=zh" title="Web Style Visualisation 组件库" loading="lazy" style="height:1700px"></iframe></div></figure></div></section><section id="chapter-agents" class="case-section  "><div class="wrap"><div class="case-section-heading"><div><span class="case-index">05</span><h2>把生成交给 Agent</h2></div><p>网站通过 WebMCP 注册 8 个工具；自动化工具可以用 window.WebStyleAPI，也可以拼 URL 或装离线的 Agent Skill。</p></div><figure class="fb-gateways"><ol class="fb-gw-entries"><li><span>0<!-- -->1</span><h3>WebMCP</h3><p class="fb-gw-who">浏览器里的 Agent</p><ul class="fb-gw-names"><li><code>list_styles</code></li><li><code>get_current_style</code></li><li><code>get_variable_definitions</code></li><li><code>apply_style</code></li><li><code>set_variables</code></li><li><code>reset_style</code></li><li><code>export_css</code></li><li><code>get_share_url</code></li></ul><p class="fb-gw-note">注册 8 个工具，直接调用</p></li><li><span>0<!-- -->2</span><h3>WebStyleAPI</h3><p class="fb-gw-who">Playwright 等自动化脚本</p><ul class="fb-gw-names"><li><code>applyStyle()</code></li><li><code>applyVariables()</code></li><li><code>exportCSS()</code></li></ul><p class="fb-gw-note">变量合并到当前风格上</p></li><li><span>0<!-- -->3</span><h3>URL 参数</h3><p class="fb-gw-who">任何人</p><ul class="fb-gw-names"><li><code>?style=</code></li><li><code>?variables=</code></li></ul><p class="fb-gw-note">地址栏随调整同步，复制即分享</p></li><li><span>0<!-- -->4</span><h3>Agent Skill</h3><p class="fb-gw-who">Claude Code · Codex · Cursor</p><ul class="fb-gw-names"><li><code>SKILL.md</code></li></ul><p class="fb-gw-note">离线也能生成 CSS</p></li></ol></figure></div></section><section class="next-project"><a class="wrap" href="/project/shokz/"><span>下一个项目</span><div><h2>OpenSwim Pro 2 UX Design</h2><svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><p>让耳机里的音乐陪你游完每一程</p></a></section><div class="detail-bottom wrap"><a href="/#work">返回全部项目<svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><span>陆俊荣</span></div></main></div></body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="robots" content="index, follow, noimageindex, max-image-preview:none" />
+    <meta name="description" content="Gocus 是一条贴在编辑器旁的 Git 面板，为 Codex、Claude Code 这类 AI 编程工具设计。" />
+    <title>Gocus — 陆俊荣 — 设计作品集</title>
+    <script>
+      // First visit to a Chinese (unprefixed) page: send non-Chinese browsers to /en before paint.
+      // A choice made with the language toggle (localStorage "lang") wins; explicit /en URLs and crawlers are left alone.
+      (function(){
+        var p=location.pathname;
+        if(p==='/en'||p.indexOf('/en/')===0||/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+        var stored;try{stored=localStorage.getItem('lang');}catch(e){}
+        var lang=stored;
+        if(!lang){
+          var list=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+          lang='en';
+          for(var i=0;i<list.length;i++){var l=String(list[i]).toLowerCase();if(l.indexOf('zh')===0){lang='zh';break;}if(l.indexOf('en')===0)break;}
+        }
+        if(lang==='en')location.replace('/en'+p+location.search+location.hash);
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      /* Load intro curtain (timeline in src/intro.js). Only active once the inline script below adds html.intro: no JS / reduced motion = no intro. */
+      #intro{display:none}
+      html.intro #intro{display:block;position:fixed;inset:0;z-index:300;pointer-events:none}
+      #intro>div{position:absolute;inset:0;will-change:transform}
+      .intro-band{background:#2c5a46}
+      .intro-cover{background:#d7ef69;display:grid;place-items:center}
+      .intro-sq{width:14px;height:14px;background:#182f28;animation:intro-flip 1s cubic-bezier(.7,0,.2,1) infinite}
+      .intro-bar{position:absolute;left:4.15vw;right:4.15vw;bottom:48px;height:1px;background:rgba(24,47,40,.18);overflow:hidden}
+      .intro-bar i{position:absolute;inset:0;background:#182f28;transform-origin:0 50%;transform:scaleX(0);animation:intro-load 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+      @keyframes intro-flip{0%{transform:scale(0) rotate(-90deg)}35%,100%{transform:none}}
+      @keyframes intro-load{to{transform:scaleX(.85)}}
+      @media(max-width:700px){.intro-bar{left:24px;right:24px;bottom:32px}}
+    </style>
+    <script type="module" crossorigin src="/assets/index-prWrSOTT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DTK3nFjF.css">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="Gocus — 陆俊荣 — 设计作品集" />
+    <meta property="og:description" content="Gocus 是一条贴在编辑器旁的 Git 面板，为 Codex、Claude Code 这类 AI 编程工具设计。" />
+    <link rel="canonical" href="https://jarvisluk.github.io/project/gocus/" />
+    <meta property="og:url" content="https://jarvisluk.github.io/project/gocus/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://jarvisluk.github.io/project/gocus/" />
+    <link rel="alternate" hreflang="en" href="https://jarvisluk.github.io/en/project/gocus/" />
+    <link rel="alternate" hreflang="x-default" href="https://jarvisluk.github.io/project/gocus/" />
+  </head>
+  <body><div id="intro" aria-hidden="true"><div class="intro-band"></div><div class="intro-cover"><i class="intro-sq"></i><span class="intro-bar"><i></i></span></div></div><script>
+      // Hide the page before first paint; src/intro.js plays the timeline. If that script never starts, show the page anyway.
+      (function(){
+        if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+        var d=document.documentElement,p=location.pathname.replace(/\/+$/,'');d.classList.add('intro');
+        // Home: a page load always opens on the timeline (no jump to #work / #lab, no restored scroll), and after the
+        // curtain lifts the timeline plays. In-app links to #work still scroll there. Other pages just fade in.
+        if(p===''||p==='/en'){
+          if('scrollRestoration' in history)history.scrollRestoration='manual';
+          if(location.hash==='#work'||location.hash==='#lab')history.replaceState(history.state,'',location.pathname+location.search);
+          if(!location.hash)d.classList.add('intro-hero');
+        }
+        window.__introT0=Date.now();
+        setTimeout(function(){if(!window.__introStarted){d.classList.remove('intro','intro-hero');var s=document.getElementById('intro');s&&s.remove();}},5000);
+      })();
+    </script><div id="root" data-route="/project/gocus/"><a href="#main" class="skip-link">跳至内容</a><header class="header wrap"><a class="wordmark" href="/" aria-label="陆俊荣 — 首页">陆俊荣<span class="brand-square"></span></a><nav aria-label="主导航"><a class="nav-work active" href="/#work">项目</a><a href="/#lab">小尝试</a><button class="language" aria-label="Switch to English">EN<span class="language-other"> / <!-- -->中</span></button></nav></header><main id="main" class="detail reflowed-case has-surface theme-dark" style="--case-accent:#f2b431"><section class="detail-intro wrap"><a class="back-link" href="/#work"><svg class="arrow " style="transform:rotate(180deg)" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>返回全部项目</a><div class="detail-heading"><h1>Gocus</h1><span>桌面工具 · AI 编程</span></div><div class="detail-split"><div><div class="detail-lead is-stacked"><h2>让 Git 历史留在视线里</h2><div><p>贴在 AI 编程工具旁的 Git 面板，Agent 的提交、分支和工作树一眼看清。</p><p class="detail-credit">个人项目</p><div class="detail-actions"><a class="is-primary" href="https://github.com/jarvisluk/gocus/releases/latest" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5"></path></svg>下载 macOS 版</a><a class="" href="https://github.com/jarvisluk/gocus/releases" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>查看 GitHub Releases</a></div></div></div><div class="brief-grid"><div><h3><span>0<!-- -->1</span>设计问题</h3><p>Agent 提交和开工作树比人快得多，怎样不离开对话就看清仓库？</p></div><div><h3><span>0<!-- -->2</span>设计路径</h3><p>把最常看的仓库状态压进一条窄面板，改动 Git 前都先确认。</p></div><div><h3><span>0<!-- -->3</span>项目产出</h3><p>macOS / Windows 应用、官网和 Codex 插件预览版。</p></div></div></div><div class="case-hero hero-embed"><figure class="case-embed is-app"><div class="case-embed-frame" style="width:342px;height:760px"><iframe src="/embeds/gocus/panel/index.html?lang=zh" title="Gocus 可交互面板" loading="lazy"></iframe></div></figure></div></div></section><div class="case-rail"><div class="wrap"><span class="case-rail-title">Gocus</span><nav aria-label="项目章节"><button aria-current="location"><span>01</span>情境</button><button><span>02</span>提交图</button><button><span>03</span>组件库</button><button><span>04</span>设计规范</button><button><span>05</span>图标</button></nav></div></div><section id="chapter-context" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">01</span><h2>Agent 写得越快越需要看清</h2></div><p>用 AI 写代码时，主界面是对话而不是 IDE。Agent 频繁提交、开工作树，IDE 的 Git 侧栏跟不上，完整的 Git 客户端又会打断节奏。Gocus 只放最常看的：分支、提交、工作树和当前改动。</p></div><ul class="case-principles"><li><span>0<!-- -->1</span>改动 Git 前一律先确认</li><li><span>0<!-- -->2</span>已合并的工作树标为可清理</li><li><span>0<!-- -->3</span>一键回到编辑器、Finder 或终端</li></ul></div></section><section id="chapter-graph" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">02</span><h2>让每一次分叉都读得懂</h2></div><p>提交图是看得最多的部分，分叉的弯度、节点留白和半像素对齐都对着真实仓库反复调过。下面用的就是 App 里的公式，可以拖动试试。</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/code/index.html?part=graph&amp;lang=zh" title="Gocus 提交图画线逻辑" loading="lazy" style="height:900px"></iframe></div></figure></div></section><section id="chapter-library" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">03</span><h2>一套紧凑的组件</h2></div><p>所有部件来自同一组 ui-* 原语。下面的组件取自 0.1.12 的界面和原版 CSS，各种状态并排展示，部分可以点。</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/panel/library.html?lang=zh" title="Gocus 组件库" loading="lazy" style="height:1400px"></iframe></div></figure></div></section><section id="chapter-guidelines" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">04</span><h2>规则写进代码里</h2></div><p>字号、颜色、间距和控件尺寸都收在 CSS token 里，下面的数值实时读取；规则写在 DESIGN.md，由 Stylelint 在每次提交前检查。</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/panel/guidelines.html?lang=zh" title="Gocus 设计规范" loading="lazy" style="height:1000px"></iframe></div></figure></div></section><section id="chapter-identity" class="case-section  case-dark"><div class="wrap"><div class="case-section-heading"><div><span class="case-index">05</span><h2>图标：一条主线和一个分支</h2></div><p>图标取自提交图：石墨底板、淡出的点阵、琥珀色主线上的三个提交和一条蓝色分支。下面把原始 SVG 拆成五层，可以展开、看结构线或单独查看某一层。</p></div><figure class="case-embed is-sheet"><div class="case-embed-frame"><iframe src="/embeds/gocus/icon/index.html?lang=zh" title="Gocus 图标拆解" loading="lazy" style="height:1500px"></iframe></div></figure></div></section><section class="next-project"><a class="wrap" href="/project/web-style/"><span>下一个项目</span><div><h2>Web Style Visualisation</h2><svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><p>把风格名词拆成参数</p></a></section><div class="detail-bottom wrap"><a href="/#work">返回全部项目<svg class="arrow " width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><span>陆俊荣</span></div></main></div></body>
+</html>
