@@ -1,60 +1,469 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jarvis Luk — Open-Source Projects</title>
-<meta name="description" content="Open-source developer tools and native apps by Jarvis Luk, including Pebble Bot (local-first multi-agent coding orchestrator), Pebble Remote Desktop, Gocus, and Calo.">
+<title>Jarvis Luk — Open-Source AI Tools, Native Interfaces &amp; Hardware Workflows</title>
+<meta name="description" content="Open-source projects by Jarvis Luk: Pebble Bot local-first multi-agent orchestrator, Pebble Remote Desktop, Gemini Desktop Swarm, Gocus, Calo, and HCI hardware tools.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jarvisluk.github.io/">
-<meta name="robots" content="index, follow">
-<style>
-  :root { color-scheme: light dark; --bg: #fff; --fg: #171717; --muted: #52525b; --card: #f6f6f7; --border: #e4e4e7; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0a0a0a; --fg: #f4f4f5; --muted: #a1a1aa; --card: #18181b; --border: #27272a; } }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
-  main { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
-  h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
-  .lead { margin: 0 0 32px; color: var(--muted); }
-  .grid { display: grid; gap: 14px; }
-  .card { display: block; padding: 18px 20px; border-radius: 14px; background: var(--card); border: 1px solid var(--border); color: inherit; text-decoration: none; }
-  .card:hover { border-color: var(--fg); }
-  .card h2 { margin: 0 0 4px; font-size: 17px; }
-  .card p { margin: 0; font-size: 14px; color: var(--muted); }
-  footer { margin-top: 40px; font-size: 13px; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
-  footer a { color: inherit; }
-</style>
+<link rel="alternate" hreflang="en" href="https://jarvisluk.github.io/">
+<link rel="alternate" hreflang="zh-Hans" href="https://jarvisluk.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://jarvisluk.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jarvis Luk">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:title" content="Jarvis Luk — Open-Source AI Tools, Native Interfaces &amp; Hardware Workflows">
+<meta property="og:description" content="Building local-first AI developer tools, native cross-platform interfaces, and multi-agent workflows. Creator of Pebble Bot, Gocus, and Calo.">
+<meta property="og:url" content="https://jarvisluk.github.io/">
+<meta property="og:image" content="https://jarvisluk.github.io/Pebble-Bot/assets/social-preview.png?v=3">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jarvis Luk — Open-Source AI Tools &amp; Native Systems">
+<meta name="twitter:description" content="Building local-first AI developer tools, native cross-platform interfaces, and multi-agent workflows.">
+<meta name="twitter:image" content="https://jarvisluk.github.io/Pebble-Bot/assets/social-preview.png?v=3">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jarvisluk.github.io/#person",
+      "name": "Jarvis Luk",
+      "alternateName": "jarvisluk",
+      "url": "https://jarvisluk.github.io/",
+      "image": "https://avatars.githubusercontent.com/u/34740717?v=4",
+      "description": "An Industrial Designer working on HCI topics, building local-first AI developer tools, native cross-platform interfaces, and hardware workflows.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Hong Kong SAR"
+      },
+      "sameAs": [
+        "https://github.com/jarvisluk",
+        "https://jarvisluk.github.io/Pebble-Bot/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jarvisluk.github.io/#website",
+      "name": "Jarvis Luk",
+      "url": "https://jarvisluk.github.io/",
+      "inLanguage": ["en", "zh-Hans"],
+      "author": { "@id": "https://jarvisluk.github.io/#person" }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://jarvisluk.github.io/#projects",
+      "name": "Selected Open-Source Projects by Jarvis Luk",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Pebble Bot", "url": "https://jarvisluk.github.io/Pebble-Bot/" },
+        { "@type": "ListItem", "position": 2, "name": "Pebble Remote Desktop", "url": "https://github.com/jarvisluk/pebble-remote-desktop" },
+        { "@type": "ListItem", "position": 3, "name": "Gemini Desktop Swarm", "url": "https://github.com/jarvisluk/gemini-desktop-swarm" },
+        { "@type": "ListItem", "position": 4, "name": "Gocus", "url": "https://gocus.pages.dev" },
+        { "@type": "ListItem", "position": 5, "name": "Calo", "url": "https://github.com/jarvisluk/Calo" }
+      ]
+    }
+  ]
+}
+</script>
+<script>
+(function () {
+  var r = document.documentElement;
+  try {
+    var saved = localStorage.getItem('pebble-site-theme') || localStorage.getItem('pebble.site.theme');
+    if (saved === 'dark' || saved === 'light') {
+      r.setAttribute('data-theme', saved);
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      r.setAttribute('data-theme', 'dark');
+    }
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-  <h1>Jarvis Luk — Open-Source Projects</h1>
-  <p class="lead">Local-first developer tools, distributed AI agent orchestration, and native Apple/Android software.</p>
-  <div class="grid">
-    <a class="card" href="https://jarvisluk.github.io/Pebble-Bot/">
-      <h2>Pebble Bot</h2>
-      <p>Local-first multi-agent coding orchestrator for Claude Code, Codex, OpenCode &amp; 10 harnesses over a pure-Go QUIC mesh, with Git worktrees, MCP, post-quantum Vault &amp; 4K60 remote desktop.</p>
+<a class="skip-link" href="#top">Skip to main content</a>
+
+<header class="nav-wrap">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img class="brand-icon" src="favicon.svg" width="26" height="26" alt="">
+      <span>Jarvis Luk</span>
     </a>
-    <a class="card" href="https://jarvisluk.github.io/Pebble-Bot/zh/">
-      <h2>Pebble Bot（中文官网）</h2>
-      <p>开源本地优先多 Agent 编程编排平台，原生覆盖 macOS、iOS、Android、Windows 与 Web。</p>
-    </a>
-    <a class="card" href="https://github.com/jarvisluk/pebble-remote-desktop">
-      <h2>Pebble Remote Desktop</h2>
-      <p>Cross-platform low-latency remote desktop server and native Apple/Android clients.</p>
-    </a>
-    <a class="card" href="https://github.com/jarvisluk/Gocus">
-      <h2>Gocus</h2>
-      <p>Compact desktop Git side-panel companion for Claude Code, Codex &amp; Antigravity.</p>
-    </a>
-    <a class="card" href="https://github.com/jarvisluk/Calo">
-      <h2>Calo</h2>
-      <p>Native iOS wide-gamut film camera (Swift 6 + Metal + Core Image, Display P3 &amp; OKLab).</p>
-    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#flagship">Flagship</a>
+      <a href="#projects">Projects</a>
+      <a href="#focus">Focus</a>
+      <a href="https://jarvisluk.github.io/Pebble-Bot/">Pebble Bot</a>
+    </nav>
+    <div class="nav-actions">
+      <a id="lang-toggle" class="icon-btn" href="zh/" hreflang="zh-Hans" aria-label="切换到简体中文">中文</a>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark theme">Dark</button>
+      <a class="btn btn-primary btn-sm" href="https://github.com/jarvisluk" target="_blank" rel="noopener">GitHub</a>
+      <button id="mobile-menu-toggle" class="icon-btn mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Menu">
+        <svg class="mobile-menu-icon-open" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <path d="M2.75 4.75h12.5M2.75 9h12.5M2.75 13.25h12.5"/>
+        </svg>
+        <svg class="mobile-menu-icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" style="display:none">
+          <path d="M4 4l10 10M14 4L4 14"/>
+        </svg>
+      </button>
+    </div>
   </div>
-  <footer>
-    <a href="https://github.com/jarvisluk">GitHub Profile</a>
-    <a href="https://jarvisluk.github.io/Pebble-Bot/sitemap.xml">Pebble Sitemap</a>
-    <a href="https://jarvisluk.github.io/Pebble-Bot/llms.txt">llms.txt</a>
-  </footer>
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer" hidden>
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="#flagship">Flagship</a>
+      <a href="#projects">Projects</a>
+      <a href="#focus">Focus</a>
+      <a href="https://jarvisluk.github.io/Pebble-Bot/">Pebble Bot</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/jarvisluk" target="_blank" rel="noopener">GitHub Profile</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-inner">
+      <div class="hero-glaze" aria-hidden="true">
+        <span style="width:28px;background:#7aaa98"></span>
+        <span style="width:18px;background:#5b8bb5"></span>
+        <span style="width:14px;background:#9a7bc0"></span>
+        <span style="width:22px;background:#d9774b"></span>
+        <span style="width:12px;background:#7fa14a"></span>
+      </div>
+      <div class="hero-eyebrow">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Hong Kong SAR · HCI · Local-First AI &amp; Native Systems</span>
+      </div>
+      <h1>Building local-first AI tools, native interfaces, and hardware workflows.</h1>
+      <p class="hero-sub">
+        Industrial designer working on HCI, hardware, and systems engineering—creating open-source multi-agent orchestrators, native Apple &amp; Android clients, and developer utilities.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://jarvisluk.github.io/Pebble-Bot/">Explore Pebble Bot</a>
+        <a class="btn btn-secondary" href="https://github.com/jarvisluk" target="_blank" rel="noopener">GitHub @jarvisluk</a>
+      </div>
+      <div class="meta-strip">
+        <span><strong>Pebble Bot</strong> Flagship</span>
+        <span class="meta-sep" aria-hidden="true"></span>
+        <span><strong>15</strong> Featured Open-Source Repos</span>
+        <span class="meta-sep" aria-hidden="true"></span>
+        <span><strong>Go · Swift · Kotlin · TS · C</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="flagship" class="section wrap">
+    <div class="section-head-row">
+      <div class="section-head">
+        <div class="section-kicker">Flagship</div>
+        <h2>Core ecosystem &amp; orchestration</h2>
+        <p>Local-first infrastructure built to run coding agents, native screens, and parallel multi-agent swarms directly on your own machines.</p>
+      </div>
+      <div class="section-glaze-bars" aria-hidden="true">
+        <span style="--w:34px;--bg:#7aaa98"></span>
+        <span style="--w:22px;--bg:#5b8bb5"></span>
+        <span style="--w:16px;--bg:#9a7bc0"></span>
+      </div>
+    </div>
+
+    <div class="bento">
+      <article class="card span-12 flagship-card">
+        <div class="flagship-body">
+          <div class="flagship-head">
+            <span class="flagship-badge">Flagship · Open Source</span>
+            <span class="project-lang">Go · Swift · Kotlin · TypeScript</span>
+            <span class="project-stars" data-repo-stars="Pebble-Bot">★ 1</span>
+          </div>
+          <h3 class="flagship-title">Pebble Bot</h3>
+          <p class="flagship-desc">
+            Local-first multi-agent orchestrator for Claude Code, Codex, OpenCode, and 10 coding harnesses over a pure-Go QUIC private mesh—with isolated Git worktrees, post-quantum Pebble Vault, MCP, and 4K60 non-intrusive remote desktop across macOS, iOS, Android, Windows, Linux, and Web.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Pure-Go QUIC Mesh</span>
+            <span class="chip">10 Coding Harnesses</span>
+            <span class="chip">Git Worktree Ripples</span>
+            <span class="chip">ML-KEM-1024 Vault</span>
+            <span class="chip">4K60 Remote Desktop</span>
+          </div>
+          <div class="flagship-actions">
+            <a class="btn btn-primary btn-sm" href="https://jarvisluk.github.io/Pebble-Bot/">Official Website</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/jarvisluk/Pebble-Bot" target="_blank" rel="noopener">GitHub Repo</a>
+            <a class="btn btn-secondary btn-sm" href="https://jarvisluk.github.io/Pebble-Bot/llms.txt">llms.txt</a>
+          </div>
+        </div>
+        <a class="preview-frame" href="https://jarvisluk.github.io/Pebble-Bot/" aria-label="Pebble Bot multi-client interface preview">
+          <img class="shot-light" src="assets/pebble-clients-light.webp" alt="Pebble Bot native macOS, iOS, Android, and Web interfaces in light theme" width="1280" height="720" loading="eager">
+          <img class="shot-dark" src="assets/pebble-clients-dark.webp" alt="Pebble Bot native macOS, iOS, Android, and Web interfaces in dark theme" width="1280" height="720" loading="lazy">
+        </a>
+      </article>
+
+      <article class="card card-accent span-6 reveal" style="--card-accent:#5b8bb5">
+        <div class="project-top">
+          <span class="project-lang">Kotlin · Swift · QUIC</span>
+          <span class="project-stars" data-repo-stars="pebble-remote-desktop" hidden></span>
+        </div>
+        <h3>Pebble Remote Desktop</h3>
+        <p>Standalone cross-platform, low-latency remote desktop server and native Apple &amp; Android clients—hardware-accelerated streaming over QUIC Datagrams with zero cloud relay.</p>
+        <div class="chip-row">
+          <span class="chip">4K60 Hardware Encode</span>
+          <span class="chip">Native Apple &amp; Android</span>
+        </div>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/pebble-remote-desktop" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent span-6 reveal" style="--card-accent:#9a7bc0">
+        <div class="project-top">
+          <span class="project-lang">Agent Skill · Multi-Agent</span>
+          <span class="project-stars" data-repo-stars="gemini-desktop-swarm" hidden></span>
+        </div>
+        <h3>Gemini Desktop Swarm</h3>
+        <p>Antigravity-style <code>/swarm</code> multi-agent orchestration skill for Gemini Desktop &amp; Gemini Web—parallel specialist subagents, shared <code>#seq</code> message board, independent verifier, and live Canvas Swarm Board.</p>
+        <div class="chip-row">
+          <span class="chip">Parallel Subagents</span>
+          <span class="chip">Independent Verifier</span>
+        </div>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/gemini-desktop-swarm" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" class="section wrap">
+    <div class="section-head-row">
+      <div class="section-head">
+        <div class="section-kicker">Open Source</div>
+        <h2>Tools, native apps &amp; experiments</h2>
+        <p>Selected public repositories across AI developer tooling, native Apple &amp; hardware systems, and interactive web utilities.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; Agents</button>
+        <button class="filter-btn" type="button" data-filter="native" aria-pressed="false">Native &amp; Hardware</button>
+        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Creative Web</button>
+      </div>
+    </div>
+
+    <div class="bento">
+      <article class="card card-accent project-card span-4 reveal" data-category="ai" style="--card-accent:#7aaa98">
+        <div class="project-top">
+          <span class="project-lang">JavaScript · Git UI</span>
+          <span class="project-stars" data-repo-stars="Gocus">★ 3</span>
+        </div>
+        <h3>Gocus</h3>
+        <p>Compact desktop Git side-panel companion for Claude Code, Codex &amp; Antigravity—live branches, worktrees, diffs, and history without leaving your flow.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://gocus.pages.dev" target="_blank" rel="noopener">Live Site ↗</a>
+            <a class="project-link project-link-muted" href="https://github.com/jarvisluk/Gocus" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="native" style="--card-accent:#d9774b">
+        <div class="project-top">
+          <span class="project-lang">Swift 6 · Metal · Core Image</span>
+          <span class="project-stars" data-repo-stars="Calo" hidden></span>
+        </div>
+        <h3>Calo</h3>
+        <p>Native iOS wide-gamut film camera built with Swift 6, Metal, and Core Image—end-to-end Display P3 &amp; OKLab color pipeline for straight-out-of-camera film rendering.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/Calo" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="ai" style="--card-accent:#9a7bc0">
+        <div class="project-top">
+          <span class="project-lang">Desktop Pet · Codex</span>
+          <span class="project-stars" data-repo-stars="remilia-codex-pet">★ 13</span>
+        </div>
+        <h3>remilia-codex-pet</h3>
+        <p>Smooth, non-pixelated Remilia custom desktop pet for OpenAI Codex, inspired by Zenless Zone Zero character merchandise.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/remilia-codex-pet" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="web" style="--card-accent:#c49a3c">
+        <div class="project-top">
+          <span class="project-lang">JavaScript · Canvas</span>
+          <span class="project-stars" data-repo-stars="damage-sensor-tape">★ 6</span>
+        </div>
+        <h3>damage-sensor-tape</h3>
+        <p>Interactive web generator for Death Stranding's Damage Sensor Tape with faithful live preview, custom text &amp; status states, and high-res export.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://damage-sensor-tape.pages.dev" target="_blank" rel="noopener">Live App ↗</a>
+            <a class="project-link project-link-muted" href="https://github.com/jarvisluk/damage-sensor-tape" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="ai" style="--card-accent:#5b8bb5">
+        <div class="project-top">
+          <span class="project-lang">TypeScript · npm</span>
+          <span class="project-stars" data-repo-stars="opencode-remote-desktop" hidden></span>
+        </div>
+        <h3>opencode-remote-desktop</h3>
+        <p>macOS computer-use and remote desktop host for OpenCode: desktop and signed-in browser automation, live human takeover, and 24/7 AI agent routines.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/opencode-remote-desktop" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="project-link project-link-muted" href="https://www.npmjs.com/package/opencode-remote-desktop" target="_blank" rel="noopener">npm</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="native" style="--card-accent:#7fa14a">
+        <div class="project-top">
+          <span class="project-lang">C · ESP32 · USB HID</span>
+          <span class="project-stars" data-repo-stars="esp32-iphone-agent" hidden></span>
+        </div>
+        <h3>esp32-iphone-agent</h3>
+        <p>Let any OpenAI-compatible vision model operate a real iPhone using a $7 ESP32—AirPlay eyes, USB HID hands, no Mac, no developer account, no jailbreak.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/esp32-iphone-agent" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="ai" style="--card-accent:#7aaa98">
+        <div class="project-top">
+          <span class="project-lang">TypeScript · dsh Plugin</span>
+          <span class="project-stars" data-repo-stars="dsh-projectless-session">★ 3</span>
+        </div>
+        <h3>dsh-projectless-session</h3>
+        <p>DeepSeek Harness plugin adding projectless sessions with isolated, date-organized working directories—no pre-existing repo required.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/dsh-projectless-session" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="native" style="--card-accent:#5b8bb5">
+        <div class="project-top">
+          <span class="project-lang">Swift · macOS</span>
+          <span class="project-stars" data-repo-stars="HeadsetGesture">★ 1</span>
+        </div>
+        <h3>HeadsetGesture</h3>
+        <p>Map wired and USB-C headset Play/Pause and volume button taps or long presses to custom shortcuts, keys, and shell commands on macOS.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/HeadsetGesture" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="native" style="--card-accent:#d9774b">
+        <div class="project-top">
+          <span class="project-lang">JavaScript · EasyEDA Pro</span>
+          <span class="project-stars" data-repo-stars="easyeda-pcb-design" hidden></span>
+        </div>
+        <h3>easyeda-pcb-design</h3>
+        <p>Agent Skill for EasyEDA Pro schematic &amp; PCB design—routed workflows and DRC/DFM audits for high-speed, RF, BGA/HDI, and controlled-impedance boards.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/easyeda-pcb-design" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="ai" style="--card-accent:#9a7bc0">
+        <div class="project-top">
+          <span class="project-lang">Dev Tool · Visualization</span>
+          <span class="project-stars" data-repo-stars="afterlight" hidden></span>
+        </div>
+        <h3>afterlight</h3>
+        <p>See what your coding agent actually did: every file it touched, drawn as a live interactive tree.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/afterlight" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="web" style="--card-accent:#7fa14a">
+        <div class="project-top">
+          <span class="project-lang">Imaging · Print Utility</span>
+          <span class="project-stars" data-repo-stars="id-card-scan-a4" hidden></span>
+        </div>
+        <h3>id-card-scan-a4</h3>
+        <p>Turn ID card photos into a clean 1:1 A4 print layout with perspective rectification, white balance, and background matching.</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jarvisluk/id-card-scan-a4" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-accent project-card span-4 reveal" data-category="ai" style="--card-accent:#c49a3c">
+        <div class="project-top">
+          <span class="project-lang">Python · Curated Index</span>
+          <span class="project-stars" data-repo-stars="awesome-dsh-plugin" hidden></span>
+        </div>
+        <h3>awesome-dsh-plugin</h3>
+        <p>A curated directory and web index of community plugins and extensions for DeepSeek Harness (<code>dsh</code>).</p>
+        <div class="project-foot">
+          <div class="project-links">
+            <a class="project-link" href="https://awesome-dsh-plugin.com" target="_blank" rel="noopener">Directory ↗</a>
+            <a class="project-link project-link-muted" href="https://github.com/jarvisluk/awesome-dsh-plugin" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="focus" class="section wrap">
+    <div class="section-head">
+      <div class="section-kicker">Focus</div>
+      <h2>How these projects fit together</h2>
+      <p>Three overlapping areas shaped by industrial design, human-computer interaction, and local-first software craft.</p>
+    </div>
+
+    <div class="sec-grid">
+      <article class="card card-accent reveal" style="--card-accent:#7aaa98">
+        <h3>Local-first agent systems</h3>
+        <p>AI coding tools should run on hardware you own without routing credentials through third-party relays. Pure-Go QUIC meshes, Git worktree isolation, and least-privilege MCP servers keep multi-agent work fast and auditable.</p>
+      </article>
+      <article class="card card-accent reveal" style="--card-accent:#5b8bb5">
+        <h3>Native interface craft</h3>
+        <p>Every platform has its own ergonomics. Building directly with SwiftUI, Metal, Kotlin, and lightweight web views delivers responsive latency, clean typography, and tactile feedback without heavy runtime wrappers.</p>
+      </article>
+      <article class="card card-accent reveal" style="--card-accent:#d9774b">
+        <h3>Hardware &amp; HCI bridges</h3>
+        <p>From EasyEDA Pro PCB design skills and ESP32 USB HID phone control to macOS headset gestures, bridging physical input/output with modern software makes everyday tools feel tangible.</p>
+      </article>
+    </div>
+  </section>
 </main>
+
+<footer class="wrap footer">
+  <div>Jarvis Luk · Hong Kong SAR · Open-Source Projects</div>
+  <div class="footer-links">
+    <a href="https://github.com/jarvisluk" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://jarvisluk.github.io/Pebble-Bot/">Pebble Bot</a>
+    <a href="https://jarvisluk.github.io/Pebble-Bot/llms.txt">Pebble llms.txt</a>
+    <a href="sitemap.xml">Sitemap</a>
+    <a href="zh/" hreflang="zh-Hans">简体中文</a>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
 </body>
 </html>

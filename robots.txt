@@ -13,4 +13,5 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+Sitemap: https://jarvisluk.github.io/sitemap.xml
 Sitemap: https://jarvisluk.github.io/Pebble-Bot/sitemap.xml
